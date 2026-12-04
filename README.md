@@ -1,6 +1,6 @@
 # 🧬 Lipid Nanoparticle Cytotoxicity Database (LNPCD)
 
-![App Screenshot](lnpcd_workflow.pptx)
+![App Screenshot](lnpcd_workflow.jpg)
 
 ## 📄 Dataset Overview
 LNPCD is a standardized, machine-learning-ready dataset of lipid nanoparticle (LNP)
