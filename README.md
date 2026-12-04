@@ -1,5 +1,7 @@
 # 🧬 Lipid Nanoparticle Cytotoxicity Database (LNPCD)
 
+![App Screenshot](lnpcd_workflow.pptx)
+
 ## 📄 Dataset Overview
 LNPCD is a standardized, machine-learning-ready dataset of lipid nanoparticle (LNP)
 formulations paired with their reported cytotoxicity outcomes, aggregated and harmonized
@@ -53,10 +55,6 @@ All numeric features are given in natural units; categorical fields (`Helper_lip
   longest non-ring carbon run, molecular weight, C=C/C#C unsaturation, protonatable nitrogens).
 * **Targets:** cytotoxicity is provided in two aligned forms — continuous normalized
   (`viability`), continuous raw (`viability_raw_percent`)
-
-## ⚠️ Important Note on Comparability
-Samples come from different laboratories, assays, and dosing conventions, so the readouts
-are **not perfectly comparable across source studies**. Values are as reported by the original studies and are not a calibrated reference standard.
 
 ## ⚖️ License
 Code and data are licensed separately:
